@@ -1,0 +1,16 @@
+1. Modelado de base de datos: versión 3
+	https://github.com/evals7/ComparaCarburantes/blob/main/Primera%20Entrega/modelado%20ER%20Javi/otro_proyecto_carburantes.sql
+2. Arquitectura
+	Aplicación android contra la API de MITECO (esto solo nos permite leer la información de la web, consultar los datos que ofrece)
+	Aplicación android + API REST (Java + Springboot) + API MITECO. apirest para poder añadir información extra (recomendación si queremos meter comentarios y evaluar o hacer un ranking según valoraciones de usuarios, etc.)
+		Backend Spring Boot: una tarea @Scheduled descarga el JSON del MITECO cada cierto tiempo y actualiza MySQL/PostgreSQL.
+		API propia: endpoints del tipo /estaciones?municipio=X&combustible=Y que ya devuelven los resultados ordenados por precio.
+		
+3. Ampliar Estado actual, comparativa aplicaciones existentes y aporte al mercado
+4. Desarrollar la metodología y limpiar el pdf
+
+
+Tareas:
+	Eva: rehacer el word de la presentación / ver clase de david
+	Javi y Alex: buscar como hacer la arquitectura de la APIREST propia y como insertar los campos que queremos añadir para aportar valor
+	
